@@ -1,0 +1,88 @@
+.add-note-card {
+    background-color: var(--background);
+    width: 100%;
+    height: 100dvh;
+    padding: 1rem;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+    
+    top: -500%;
+}
+
+.show-add-note-card {
+    top: 50%;
+}
+
+.add-note-card_inputs {
+    font-family: spartan;
+    width: 100%;
+    background-color: transparent;
+    padding: 1rem;
+    border: none;
+    outline: none;
+}
+
+.add-note-card_inputs::placeholder {
+    color: #222;
+}
+
+.add-note-card_title {
+    font-size: 33px;
+    color: var(--headingText);
+    text-transform: capitalize;
+}
+
+.add-note-card_span {
+    font-size: 12px;
+    display: inline-block;
+    color: #666;
+}
+
+.add-note-card_content {
+    height: 78%;
+    font-size: 22px;
+    color: var(--regularText);
+    line-height: 150%;
+    text-align: justify;
+}
+
+.add-note-card_btn {
+    font-size: 30px;
+    width: 55px;
+    height: 55px;
+    border-radius: 100px;
+    position: absolute;
+    display: flex;
+    top: 10px;
+    right: 10px;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0px 0px 0 1px #111111;
+    background-color: transparent;
+    color: var(--headingText);
+    transition: .3s;
+    outline: none;
+    border: none;
+}
+
+.add-note-card_btn:active {
+    background-color: var(--primary);
+    box-shadow: 0px 0px 0 5px var(--primaryShadow);
+}
+
+.title-center {
+    direction: rtl;
+    text-align: center;
+    font-family: vazir;
+    font-size: 25px;
+}
+
+.content-rtl {
+    direction: rtl;
+    font-family: vazir;
+    font-size: 16px;
+    line-height: 160%;
+}

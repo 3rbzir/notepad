@@ -1,0 +1,72 @@
+.notes-area {
+    width: 90%;
+    margin: auto;
+    padding-bottom: 5vh;
+}
+
+.note {
+    width: 100%;
+    border: .1px solid #111;
+    background-color: #111117;
+    padding: .5rem;
+    margin-top: 1rem;
+    position: relative;
+    border-radius: 1rem;
+    overflow: hidden;
+}
+
+.note>span{
+    color: #666;
+    font-size: 12px;
+    position: absolute;
+    top: .8rem;
+    left: .8rem;
+    font-family: spartan;
+}
+
+.note>h2 {
+    color: var(--headingText);
+    padding: 3rem 1rem;
+    font-size: 25px;
+    text-transform: capitalize;
+    font-family: spartan;
+    overflow-wrap: anywhere;
+}
+
+.note>pre {
+    color: var(--regularText);
+    padding: 0 1rem 1rem 1rem;
+    margin-top: -1rem;
+    font-family: spartan;
+    font-size: 17px;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    text-align: justify;
+    line-height: 150%;
+}
+
+.note>button {
+    position: absolute;
+    top: 0;
+    right: 0;
+    font-size: 30px;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #222;
+    color: var(--regularText);
+    border: none;
+    outline: none;
+    border-bottom-left-radius: 50%;
+}
+
+.note>button:hover {
+    background-color: var(--primary);
+}
+
+.dir-rtl {
+    direction: rtl;
+    font-family: vazir;
+}
